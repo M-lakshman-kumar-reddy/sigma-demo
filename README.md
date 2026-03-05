@@ -1,2 +1,2 @@
 # sigma-demo
-for git practices 
+for git and githud practices 
